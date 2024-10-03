@@ -44,12 +44,6 @@
     <ClInclude Include="settings.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="includes.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="variables.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
     <ClInclude Include="general.h">
       <Filter>Header Files\Utility</Filter>
     </ClInclude>
