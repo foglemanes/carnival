@@ -1,13 +1,13 @@
-# JamRAT
+# SampleProgram
 [![Build status](https://ci.appveyor.com/api/projects/status/0au5goobwkwhvmgu?svg=true)](https://ci.appveyor.com/project/werkamsus/lilith) [![license](https://img.shields.io/github/license/mashape/apistatus.svg)](https://github.com/werkamsus/Lilith/blob/master/LICENSE)
 
 **Free & Native Open Source C++ Remote Administration Tool for Windows**
 
-JamRAT is a customized LilithRAT.  This is console-based ultra light-weight RAT developed in C++. It features a straight-forward set of [commands](#commands) that allows for near complete control of a machine.
+SampleProgram is a customized LilithRAT.  This is console-based ultra light-weight RAT developed in C++. It features a straight-forward set of [commands](#commands) that allows for near complete control of a machine.
 
 Disclaimer
 ---
-The use of this software on any device that is not your own is highly discouraged. You need to obtain explicit permission from the owner if you intend to use JamRAT in an alien environment, any illicit installation will likely be prosecuted by the jurisdiction the (ab)use occurs in.
+The use of this software on any device that is not your own is highly discouraged. You need to obtain explicit permission from the owner if you intend to use SampleProgram in an alien environment, any illicit installation will likely be prosecuted by the jurisdiction the (ab)use occurs in.
 
 Features
 ---
